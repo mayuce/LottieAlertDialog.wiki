@@ -8,9 +8,9 @@ image::https://img.shields.io/badge/license-MIT-yellowgreen.svg[]
 
 This library helps you to create bunch of alert dialogs with Lottie.
 
-image::Images/alertdialog_medium.png[]
+image::https://github.com/mayuce/LottieAlertDialog/blob/master/Images/alertdialog_medium.png?raw=true[]
 
-image::Images/showroom.gif[200,400]
+image::https://github.com/mayuce/LottieAlertDialog/blob/master/Images/showroom.gif?raw=true[200,400]
 
 ## Requirements
 
@@ -132,7 +132,7 @@ You can use same instance without interrupting view. If you don't set a variable
 
 * Thanks *airbnb* for Lottie.
 
-image::Images/alertdialog2_medium.png[]
+image::https://github.com/mayuce/LottieAlertDialog/blob/master/Images/alertdialog2_medium.png?raw=true[]
 
 [source,bourne]
 ----
